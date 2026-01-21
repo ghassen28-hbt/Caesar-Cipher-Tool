@@ -10,18 +10,21 @@ This Caesar Cipher Tool allows you to:
 - **Crack** encrypted messages using brute force attack (tries all 26 possible shifts)
 
 ## Installation
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/ghassen28-hbt/Caesar-Cipher-Tool.git
 
+2.  **Navigate into the directory:**
+    ```bash
+    cd caesar-cipher-tool
+    ```
+
+3.  **Run the tool:**
+    ```bash
+    python caesar_tool.py --help
+    ```
 ### Prerequisites
 - Python 3.6 or higher
-
-### Steps
-
-1. **Clone or download the project**
-   ```bash
-   cd "path\to\caser cipher tool"
-   ```
-
-2. **No additional dependencies required** - the tool uses only Python standard library
 
 
 ### Basic Commands
